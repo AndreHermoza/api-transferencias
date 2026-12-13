@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: api-transferencias
+
+  config:
+    import:
+      optional:file:.env[.properties]
+
+  datasource:
+    url: jdbc:sqlserver://localhost:1433;databaseName=transferencias;encrypt=true;trustServerCertificate=true
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+
+  jpa:
+    hibernate:
+      ddl-auto:
+        validate
+
+    open-in-view:
+      false
